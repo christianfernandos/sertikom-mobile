@@ -42,8 +42,8 @@ class _LoginScreenState extends State<LoginScreen> {
       final inputPass = _passwordController.text;
 
       // Jika cocok: pindah ke Beranda dan hapus stack login.
-      if (inputUser == (username ?? 'user') &&
-          inputPass == (password ?? 'user')) {
+      if (inputUser == (username ?? 'chris') &&
+          inputPass == (password ?? 'chris098')) {
         if (!mounted) return;
         Navigator.pushReplacement(
           context,
@@ -159,6 +159,11 @@ class _LoginScreenState extends State<LoginScreen> {
                               TextField(
                                 controller: _usernameController,
                                 textInputAction: TextInputAction.next,
+                                obscureText: true,
+                                enableSuggestions: false,
+                                autocorrect: false,
+                                enableInteractiveSelection: false,
+                                obscuringCharacter: '•',
                                 decoration: InputDecoration(
                                   labelText: 'Username',
                                   hintText: 'user',
