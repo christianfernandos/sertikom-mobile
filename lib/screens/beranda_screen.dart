@@ -472,6 +472,9 @@ class _BerandaScreenState extends State<BerandaScreen> {
         baselineY: 0,
         barTouchData: BarTouchData(
           enabled: false,
+          touchTooltipData: BarTouchTooltipData(
+            getTooltipItem: (_, __, ___, ____) => null,
+          ),
         ),
         titlesData: FlTitlesData(
           topTitles:
@@ -528,6 +531,7 @@ class _BerandaScreenState extends State<BerandaScreen> {
           return BarChartGroupData(
             x: i,
             barsSpace: 4,
+            showingTooltipIndicators: const [],
             barRods: [
               BarChartRodData(
                 toY: v,
